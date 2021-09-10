@@ -9,7 +9,7 @@ Players will get to enjoy a chess experience with a unique AI unlike those alrea
 Our chess game will be developed in Microsoft Visual Studio while using C#. Other languages can produce similar engines, but we decided on C# for a couple of reasons. One, it is the most familiar language to our team, two, it is a very fast language that is simple to use and has an extensive library, and three, it is a modern language that is great learn now to prepare us for the future.
 
 Visual Studio will provide us with the necessary development tools throughout our project. We want our chess game to run on any machine with no problems. This can be a challenge for a chess engine due to sheer amount of possibilities that a single game of chess can produce. It will be a priority to make sure our code is fast and efficient. With the right resource allocation, the game will be able to run on any machine. C# and Visual Studio are a powerful combo and provide us with all of the necessary tools throughout our project to build our chess game.
-### Feasibility
+##  Feasibility
 
 The creation of a virtual chess game has become one of the most convenient ways for two players to come together and play chess as most people who play the game do not have a real chessboard. Playing chess allows two players to try to outsmart each other through the use of pieces that do different things in an attempt to capture their opponent's king. 
 
