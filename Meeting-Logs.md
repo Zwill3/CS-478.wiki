@@ -12,3 +12,18 @@ None
 * Get a start on building the chess board
 ### Duration
 20 minutes
+
+# 9/21/20
+## Absent
+None
+## Meeting Summary
+### What have you done?
+* Finished our presentation
+* Finished setting up our GitHub and IDEs
+### What are you working on?
+* Completing user stories for our project
+### What do you plan to do next?
+* Begin working on our chessboard
+* Start designing the graphical interface of the game
+### Duration
+20 minutes
