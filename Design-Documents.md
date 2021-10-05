@@ -1,0 +1,1 @@
+This page of the wiki is dedicated to our design documents that lay the groundwork from which we will build the project up from.
