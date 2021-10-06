@@ -1,1 +1,1 @@
-![](https://lucid.app/lucidchart/8cd97b17-29e1-410e-8bce-9688df0113bb/edit?beaconFlowId=1B5914F6F01EAF2C&invitationId=inv_94ce8674-16f6-486d-8022-ea834e151652&page=0_0#) This page of the wiki is dedicated to our design documents that lay the groundwork from which we will build the project up from.
+This page of the wiki is dedicated to our design documents that lay the groundwork from which we will build the project up from.
