@@ -1,4 +1,21 @@
-# 9/27/20
+# 10/05/21
+## Absent
+None
+## Meeting Summary
+### What have you done?
+* Discussed Design Documentation
+* Talked about plans for the chess game after the Design Documentation is completed
+### What are you working on?
+* Graphics of the game
+* Building the chess board
+* Design Documentation and UML
+### What do you plan to do next?
+* Add graphics to the chess board
+* Have a working chess board
+### Duration
+20 minutes
+
+# 9/27/21
 ## Absent
 None
 ## Meeting Summary
@@ -14,7 +31,7 @@ None
 ### Duration
 20 minutes
 
-# 9/21/20
+# 9/21/21
 ## Absent
 None
 ## Meeting Summary
@@ -29,7 +46,7 @@ None
 ### Duration
 20 minutes
 
-# 9/13/20
+# 9/13/21
 ## Absent
 None
 ## Meeting Summary
