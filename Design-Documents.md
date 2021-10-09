@@ -1,1 +1,1 @@
-This page of the wiki is dedicated to our design documents that lay the groundwork from which we will build the project up from.
+![This component diagram gives an understanding of the flow of the logic of a turn.  It starts with a mouse click resulting in the player's move being conducted and then sending the updated board to the AI.  While the AI has many components, for the purpose of displaying a turn, it is generalized as one.](https://github.com/Zwill3/CS-478/blob/7092c2b9e4162cbda0f9b4d1ec2fb86781eb53a8/chessComponentDiagram.png)
