@@ -1,3 +1,19 @@
+# 11/17/21
+## Absent
+None
+## Meeting Summary
+### What have you done?
+* Finished phase 1 coding
+### What are you working on?
+* Finishing the board class and movements that go along with that
+* User interface for the game
+* The AI as a whole
+### What do you plan to do next?
+* Finish the board class and have a playable game
+* Add the User interface and AI to the game
+### Duration
+20 minutes
+
 # 10/05/21
 ## Absent
 None
